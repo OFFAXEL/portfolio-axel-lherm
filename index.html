@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio d'Axel Lherm, étudiant en réseaux et télécommunications.">
+  <title>Axel Lherm — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#profil" aria-label="Retour à l'accueil">
+      <span class="brand-mark">AL</span>
+      <span>Axel Lherm</span>
+    </a>
+
+    <nav class="tabs" aria-label="Navigation principale" role="tablist">
+      <button class="tab is-active" id="tab-profil" role="tab" aria-selected="true" aria-controls="profil" data-tab="profil">Profil</button>
+      <button class="tab" id="tab-administrer" role="tab" aria-selected="false" aria-controls="administrer" data-tab="administrer">Administrer</button>
+      <button class="tab" id="tab-connecter" role="tab" aria-selected="false" aria-controls="connecter" data-tab="connecter">Connecter</button>
+      <button class="tab" id="tab-programmer" role="tab" aria-selected="false" aria-controls="programmer" data-tab="programmer">Programmer</button>
+    </nav>
+
+    <a class="header-contact" href="mailto:lherm.axel@gmail.com">Me contacter</a>
+  </header>
+
+  <main>
+    <section class="panel is-active" id="profil" role="tabpanel" aria-labelledby="tab-profil">
+      <div class="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Disponible pour un stage</p>
+          <h1>Axel <em>Lherm</em></h1>
+          <p class="hero-role">Étudiant en Réseaux & Télécommunications</p>
+          <p class="intro">Je transforme les concepts techniques en réalisations concrètes. Curieux et motivé, je développe mes compétences dans les réseaux, les télécommunications et la programmation.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" data-go="administrer">Découvrir mes compétences <span aria-hidden="true">→</span></button>
+            <a class="button button-secondary" href="CV%20Lherm%20Axel.pdf" target="_blank" rel="noopener">Voir mon CV</a>
+          </div>
+        </div>
+
+        <aside class="profile-card reveal" aria-label="Présentation rapide">
+          <div class="profile-card-head">
+            <span class="profile-monogram">AL</span>
+            <span class="profile-status"><i></i> Recherche de stage</span>
+          </div>
+          <div class="profile-card-body">
+            <p>PORTFOLIO / 2026</p>
+            <h2>Axel Lherm</h2>
+            <span>Étudiant RT — IUT Dijon-Auxerre</span>
+          </div>
+          <div class="profile-card-grid">
+            <div>
+              <small>FORMATION</small>
+              <strong>BUT 1 — RT</strong>
+            </div>
+            <div>
+              <small>LOCALISATION</small>
+              <strong>Dijon / Auxerre</strong>
+            </div>
+            <div>
+              <small>EXPÉRIENCES</small>
+              <strong>Réseaux & Web</strong>
+            </div>
+            <div>
+              <small>OBJECTIF</small>
+              <strong>Stage 2026</strong>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="profile-grid">
+        <article class="info-card reveal">
+          <span class="card-number">01</span>
+          <p class="card-label">À propos</p>
+          <h2>Curieux, autonome & déterminé.</h2>
+          <p>Étudiant sérieux et motivé, je souhaite mettre mes compétences et mon dynamisme au service d'une entreprise dans le cadre d'un emploi étudiant ou d'un stage.</p>
+        </article>
+
+        <article class="info-card reveal">
+          <span class="card-number">02</span>
+          <p class="card-label">Formation</p>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span>2026 — 2029</span>
+              <strong>Réseaux & télécommunications</strong>
+              <p>IUT Dijon-Auxerre</p>
+            </div>
+            <div class="timeline-item">
+              <span>2025 — 2026</span>
+              <strong>Bachelor Ingénierie & Numérique</strong>
+              <p>Efrei, Villejuif</p>
+            </div>
+            <div class="timeline-item">
+              <span>2025</span>
+              <strong>Baccalauréat général</strong>
+              <p>Mathématiques & NSI</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="info-card reveal">
+          <span class="card-number">03</span>
+          <p class="card-label">Contact</p>
+          <h2>Travaillons ensemble.</h2>
+          <a class="contact-row" href="mailto:lherm.axel@gmail.com">
+            <span>Mail</span>
+            <strong>lherm.axel@gmail.com</strong>
+          </a>
+          <a class="contact-row" href="tel:+33623065294">
+            <span>Téléphone</span>
+            <strong>06 23 06 52 94</strong>
+          </a>
+        </article>
+      </div>
+
+      <section class="workbook-card reveal" aria-labelledby="workbook-title">
+        <div class="workbook-heading">
+          <div>
+            <p class="card-label">Suivi du programme national</p>
+            <h2 id="workbook-title">Mon tableau de compétences</h2>
+          </div>
+          <a class="excel-link" href="Fiche_evaluation_portfolio_Lherm_Axel_RT.xlsx" download>
+            <span>Télécharger le fichier Excel</span><b>↓</b>
+          </a>
+        </div>
+        <div class="workbook-table" role="table" aria-label="Résumé des compétences principales">
+          <div class="workbook-row workbook-header" role="row">
+            <span role="columnheader">Compétence</span>
+            <span role="columnheader">Apprentissage ciblé</span>
+            <span role="columnheader">Évaluation</span>
+          </div>
+          <div class="workbook-row" role="row">
+            <strong role="cell"><span class="table-dot blue"></span>Administrer</strong>
+            <span role="cell">AC11.03 — Réseau local</span>
+            <span class="level level-high" role="cell">Maîtrise</span>
+          </div>
+          <div class="workbook-row" role="row">
+            <strong role="cell"><span class="table-dot violet"></span>Connecter</strong>
+            <span role="cell">AC12.01 — Analyse des signaux</span>
+            <span class="level level-medium" role="cell">Autonome</span>
+          </div>
+          <div class="workbook-row" role="row">
+            <strong role="cell"><span class="table-dot navy"></span>Programmer</strong>
+            <span role="cell">AC13.04 — Technologies Web</span>
+            <span class="level level-medium" role="cell">Autonome</span>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="panel" id="administrer" role="tabpanel" aria-labelledby="tab-administrer" hidden>
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Compétence 01</p>
+        <h1>Administrer</h1>
+        <p>Configurer, exploiter et maintenir des équipements, systèmes et réseaux.</p>
+      </div>
+
+      <div class="competence-layout">
+        <article class="project-feature reveal">
+          <div class="feature-top">
+            <span>RÉALISATION RT</span>
+            <span>01 / 03</span>
+          </div>
+          <div class="network-visual" aria-hidden="true">
+            <div class="node node-center"><span>CORE</span></div>
+            <div class="node node-a">VLAN</div>
+            <div class="node node-b">PC</div>
+            <div class="node node-c">SRV</div>
+            <span class="line line-a"></span>
+            <span class="line line-b"></span>
+            <span class="line line-c"></span>
+          </div>
+          <div class="feature-copy">
+            <p class="card-label">Preuve principale</p>
+            <h2>Configuration de réseaux locaux</h2>
+            <p>Plusieurs travaux pratiques ont permis de configurer des VLAN et des outils nécessaires au bon fonctionnement d'un réseau.</p>
+          </div>
+        </article>
+
+        <div class="skill-column reveal">
+          <article class="metric-card">
+            <div class="metric-head"><span>AC11.03</span><strong>Maîtrise</strong></div>
+            <h3>Configurer les fonctions de base du réseau local</h3>
+            <div class="progress"><span style="--progress: 100%"></span></div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-head"><span>AC11.04</span><strong>Maîtrise</strong></div>
+            <h3>Interagir avec les systèmes d'exploitation</h3>
+            <div class="progress"><span style="--progress: 100%"></span></div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-head"><span>AC11.05</span><strong>En acquisition</strong></div>
+            <h3>Identifier les dysfonctionnements</h3>
+            <div class="progress"><span style="--progress: 65%"></span></div>
+          </article>
+          <a class="excel-link" href="Fiche_evaluation_portfolio_Lherm_Axel_RT.xlsx" download>
+            <span>Télécharger la fiche complète</span><b>↓</b>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="connecter" role="tabpanel" aria-labelledby="tab-connecter" hidden>
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Compétence 02</p>
+        <h1>Connecter</h1>
+        <p>Analyser les signaux et comprendre les systèmes de transmission.</p>
+      </div>
+
+      <div class="competence-layout">
+        <article class="project-feature signal-feature reveal">
+          <div class="feature-top">
+            <span>RÉALISATION RT</span>
+            <span>02 / 03</span>
+          </div>
+          <div class="signal-visual" aria-hidden="true">
+            <svg viewBox="0 0 700 240" role="img">
+              <defs>
+                <linearGradient id="signalGradient" x1="0" x2="1">
+                  <stop offset="0%" stop-color="#7c91ff"/>
+                  <stop offset="100%" stop-color="#b9d8ff"/>
+                </linearGradient>
+              </defs>
+              <path class="signal-grid" d="M0 60H700M0 120H700M0 180H700M140 0V240M280 0V240M420 0V240M560 0V240"/>
+              <path class="signal-line" d="M0 135 C45 135,45 45,90 45 S135 225,180 225 S225 115,270 115 S315 20,360 20 S405 205,450 205 S495 80,540 80 S585 155,630 155 S675 70,700 70"/>
+            </svg>
+          </div>
+          <div class="feature-copy">
+            <p class="card-label">Preuve principale</p>
+            <h2>Analyse de signaux & transformée de Fourier</h2>
+            <p>Découverte de différents signaux en télécommunications et réalisation d'un code Python pour calculer une transformée de Fourier.</p>
+          </div>
+        </article>
+
+        <div class="skill-column reveal">
+          <article class="metric-card">
+            <div class="metric-head"><span>AC12.01</span><strong>Autonome</strong></div>
+            <h3>Mesurer, analyser et commenter les signaux</h3>
+            <div class="progress"><span style="--progress: 75%"></span></div>
+          </article>
+          <article class="metric-card is-muted">
+            <div class="metric-head"><span>AC12.02</span><strong>Non abordé</strong></div>
+            <h3>Caractériser les systèmes de transmission</h3>
+            <div class="progress"><span style="--progress: 8%"></span></div>
+          </article>
+          <article class="code-card">
+            <div class="code-header"><span></span><span></span><span></span><b>fourier.py</b></div>
+            <pre><code><b>import</b> numpy <b>as</b> np
+<b>import</b> matplotlib.pyplot <b>as</b> plt
+
+signal = np.sin(2 * np.pi * 5 * t)
+spectrum = np.fft.fft(signal)</code></pre>
+          </article>
+          <a class="excel-link" href="Fiche_evaluation_portfolio_Lherm_Axel_RT.xlsx" download>
+            <span>Télécharger la fiche complète</span><b>↓</b>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="programmer" role="tabpanel" aria-labelledby="tab-programmer" hidden>
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Compétence 03</p>
+        <h1>Programmer</h1>
+        <p>Développer des outils, traiter des données et créer des applications web.</p>
+      </div>
+
+      <div class="program-grid">
+        <article class="language-card reveal" data-accent="python">
+          <div class="language-icon">Py</div>
+          <span>01</span>
+          <h2>Python</h2>
+          <p>Automatisation, traitement de données, algorithmes et transformée de Fourier.</p>
+        </article>
+        <article class="language-card reveal" data-accent="web">
+          <div class="language-icon">&lt;/&gt;</div>
+          <span>02</span>
+          <h2>HTML & CSS</h2>
+          <p>Interfaces web responsive, maquettes et projets académiques en équipe.</p>
+        </article>
+        <article class="language-card reveal" data-accent="logic">
+          <div class="language-icon">C</div>
+          <span>03</span>
+          <h2>C & Java</h2>
+          <p>Programmation structurée, programmation orientée objet et algorithmique.</p>
+        </article>
+        <article class="language-card reveal" data-accent="data">
+          <div class="language-icon">SQL</div>
+          <span>04</span>
+          <h2>PHP & SQL</h2>
+          <p>Gestion de données, bases SQL et accès aux données depuis des applications.</p>
+        </article>
+      </div>
+
+      <div class="mini-game reveal" id="mini-game">
+        <div class="game-info">
+          <p class="card-label">Mini-jeu Snake</p>
+          <h2>Attrape les points</h2>
+          <p>Utilise les flèches du clavier ou les boutons directionnels pour manger les points bleus.</p>
+          <div class="game-stats">
+            <div><span>Score</span><strong id="game-score">0</strong></div>
+            <div><span>Record</span><strong id="game-best">0</strong></div>
+          </div>
+          <button class="button button-primary" id="game-start" type="button">Commencer</button>
+        </div>
+        <div class="game-area" id="game-area" aria-label="Zone du mini-jeu">
+          <p id="game-message">Prêt ?</p>
+          <canvas id="snake-canvas" width="400" height="400" aria-label="Terrain du jeu Snake"></canvas>
+          <div class="snake-controls" aria-label="Contrôles du Snake">
+            <button type="button" data-direction="up" aria-label="Haut">↑</button>
+            <button type="button" data-direction="left" aria-label="Gauche">←</button>
+            <button type="button" data-direction="down" aria-label="Bas">↓</button>
+            <button type="button" data-direction="right" aria-label="Droite">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Axel Lherm</span>
+    <button class="back-top" id="backTop">Retour en haut ↑</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
