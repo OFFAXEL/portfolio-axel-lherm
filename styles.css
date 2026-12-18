@@ -473,6 +473,12 @@ main { max-width: 1320px; margin: 0 auto; }
 .metric-card.is-muted { opacity: .72; }
 .metric-head { display: flex; justify-content: space-between; color: var(--blue); font-size: 10px; font-weight: 800; }
 .metric-card h3 { max-width: 330px; margin: 14px 0 12px; font-size: 14px; }
+.metric-card > p {
+  margin: -4px 0 12px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
 .progress { height: 4px; overflow: hidden; border-radius: 4px; background: #edf0f5; }
 .progress span { display: block; width: var(--progress); height: 100%; border-radius: 4px; background: var(--blue); }
 .excel-link {
