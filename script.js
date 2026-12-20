@@ -216,3 +216,39 @@ document.addEventListener("keydown", (event) => {
     setDirection(controls[event.key]);
   }
 });
+
+function createChristmasDecorations() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const lights = document.createElement("div");
+  lights.className = "christmas-lights";
+  lights.setAttribute("aria-hidden", "true");
+
+  const colors = ["#c83b45", "#ffd166", "#4db676", "#ffffff", "#e7a82e"];
+  for (let index = 0; index < 24; index += 1) {
+    const light = document.createElement("span");
+    light.className = "christmas-light";
+    light.style.setProperty("--light-color", colors[index % colors.length]);
+    light.style.setProperty("--light-delay", `${(index % 5) * -.22}s`);
+    lights.appendChild(light);
+  }
+  document.body.prepend(lights);
+
+  const snowfall = document.createElement("div");
+  snowfall.className = "snowfall";
+  snowfall.setAttribute("aria-hidden", "true");
+
+  for (let index = 0; index < 42; index += 1) {
+    const flake = document.createElement("span");
+    flake.className = "snowflake";
+    flake.style.left = `${Math.random() * 100}%`;
+    flake.style.setProperty("--size", `${3 + Math.random() * 5}px`);
+    flake.style.setProperty("--duration", `${8 + Math.random() * 9}s`);
+    flake.style.setProperty("--delay", `${Math.random() * -17}s`);
+    flake.style.setProperty("--drift", `${-45 + Math.random() * 90}px`);
+    snowfall.appendChild(flake);
+  }
+  document.body.appendChild(snowfall);
+}
+
+createChristmasDecorations();

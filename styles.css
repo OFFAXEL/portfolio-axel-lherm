@@ -762,3 +762,194 @@ footer {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Theme de Noël — décorations et animations uniquement */
+:root {
+  --bg: #f4f7f2;
+  --surface: #fffefb;
+  --ink: #183127;
+  --muted: #68766e;
+  --line: #dde7df;
+  --blue: #c83b45;
+  --blue-dark: #9f2632;
+  --lavender: #f7eaea;
+  --navy: #173f32;
+}
+
+body {
+  background:
+    radial-gradient(circle at 8% 12%, rgba(255,255,255,.9) 0 2px, transparent 3px),
+    radial-gradient(circle at 92% 34%, rgba(255,255,255,.72) 0 1.5px, transparent 3px),
+    linear-gradient(135deg, #edf4ef 0%, #fffaf2 55%, #edf5f1 100%);
+  background-size: 80px 80px, 110px 110px, auto;
+}
+
+.noise {
+  opacity: .12;
+  background-image: radial-gradient(#fff 0.8px, transparent 0.8px);
+  background-size: 16px 16px;
+}
+
+.topbar {
+  background: rgba(248, 252, 249, .91);
+  border-bottom-color: rgba(199, 215, 205, .9);
+  box-shadow: 0 7px 24px rgba(27, 89, 64, .07);
+}
+
+.brand-mark,
+.button-primary,
+.profile-card,
+.project-feature,
+.mini-game,
+.project-band,
+.language-card[data-accent="logic"] .language-icon {
+  background: linear-gradient(145deg, #1d4e3d, #12382c);
+}
+
+.brand-mark {
+  border: 2px solid #fff2d8;
+  box-shadow: 0 0 0 3px #c83b45, 0 5px 15px rgba(200, 59, 69, .18);
+}
+
+.tab.is-active::after,
+.eyebrow span,
+.button-primary,
+.excel-link {
+  background: #c83b45;
+}
+
+.eyebrow,
+.card-label,
+.feature-copy .card-label,
+.game-info .card-label,
+.metric-head {
+  color: #b9323d;
+}
+
+.header-contact:hover,
+.tab:hover,
+.tab.is-active,
+.contact-row:hover strong,
+.back-top:hover {
+  color: #b9323d;
+}
+
+.header-contact:hover,
+.language-card:hover {
+  border-color: #dba2a6;
+}
+
+.node-center,
+.excel-link,
+.game-info .button,
+.project-band .button-primary {
+  background: #c83b45;
+  color: #fff;
+}
+
+.profile-status i {
+  background: #79d29b;
+  box-shadow: 0 0 0 5px rgba(121, 210, 155, .12), 0 0 14px #79d29b;
+  animation: statusGlow 2s ease-in-out infinite;
+}
+
+.profile-card,
+.project-feature,
+.mini-game,
+.project-band {
+  border: 1px solid rgba(255, 255, 255, .55);
+  box-shadow: 0 24px 60px rgba(30, 83, 62, .16);
+}
+
+.profile-card::before {
+  content: "★";
+  position: absolute;
+  z-index: 3;
+  right: 28px;
+  bottom: 18px;
+  color: #ffe1a0;
+  font-size: 24px;
+  filter: drop-shadow(0 0 8px rgba(255, 225, 160, .75));
+  animation: starTwinkle 1.8s ease-in-out infinite;
+}
+
+.language-card[data-accent="python"] .language-icon { background: #2f7659; }
+.language-card[data-accent="web"] .language-icon { background: #c83b45; }
+.language-card[data-accent="data"] .language-icon { background: #718c7d; }
+
+.table-dot.violet,
+.progress span,
+.node-center {
+  background: #c83b45;
+}
+
+.level-high { color: #267755; background: #dff1e6; }
+.level-medium { color: #a12e38; background: #f7e5e6; }
+
+.snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.snowflake {
+  position: absolute;
+  top: -20px;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .92);
+  box-shadow: 0 0 5px rgba(255, 255, 255, .75);
+  animation: snowfall var(--duration) linear var(--delay) infinite;
+}
+
+.christmas-lights {
+  position: fixed;
+  z-index: 25;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 7px;
+  display: flex;
+  justify-content: space-evenly;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.christmas-light {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50% 50% 45% 45%;
+  background: var(--light-color);
+  box-shadow: 0 0 9px var(--light-color);
+  animation: lightTwinkle 1.4s ease-in-out var(--light-delay) infinite alternate;
+}
+
+@keyframes snowfall {
+  0% { transform: translate3d(0, -30px, 0) rotate(0deg); }
+  50% { transform: translate3d(var(--drift), 55vh, 0) rotate(180deg); }
+  100% { transform: translate3d(calc(var(--drift) * -.45), calc(100vh + 30px), 0) rotate(360deg); }
+}
+
+@keyframes lightTwinkle {
+  from { opacity: .38; filter: brightness(.8); }
+  to { opacity: 1; filter: brightness(1.35); }
+}
+
+@keyframes starTwinkle {
+  50% { transform: scale(.72) rotate(20deg); opacity: .65; }
+}
+
+@keyframes statusGlow {
+  50% { box-shadow: 0 0 0 7px rgba(121, 210, 155, .08), 0 0 20px #79d29b; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall,
+  .christmas-lights {
+    display: none;
+  }
+}
